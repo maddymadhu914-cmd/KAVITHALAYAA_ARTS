@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kavithalayaa Arts - Printing, design and digital services." />
+  <title>Kavithalayaa Arts | Print. Create. Deliver.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="announcement">Print with ease · Create with confidence · Visit or order online</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Kavithalayaa Arts home">
+      <span class="brand-mark">KA</span>
+      <span><strong>Kavithalayaa</strong><small>ARTS & PRINT STUDIO</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#gallery">Gallery</a>
+      <a href="#calculator">Price Calculator</a><a href="#order">Place Order</a><a href="#contact">Contact</a>
+      <button class="nav-track" data-open-track>Track Order</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><i></i> YOUR CREATIVE PRINT PARTNER</span>
+        <h1>Ideas into print.<br><em>Made beautifully.</em></h1>
+        <p>From everyday document printing to creative designs, get quality work done with a simple, reliable ordering experience.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#order">Start a print order <span>↗</span></a>
+          <a class="btn btn-light" href="#services">Explore services</a>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><b>K</b><b>A</b><b>+</b></div><span>Printing · Design · Digital services</span></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="art-glow"></div>
+        <div class="paper paper-back"><span>CREATIVE<br>STUDIO</span></div>
+        <div class="paper paper-front">
+          <div class="paper-top">KAVITHALAYAA <b>✳</b></div>
+          <div class="paper-shape"></div><div class="paper-lines"></div>
+          <strong>MAKE IT<br><em>PRINT.</em></strong><small>YOUR IDEAS, OUR CRAFT.</small>
+        </div>
+        <div class="floating-note note-one">✦ Premium quality</div><div class="floating-note note-two">↗ Easy online orders</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>PRINTING</span><b>✳</b><span>GRAPHIC DESIGN</span><b>✳</b><span>DIGITAL SERVICES</span><b>✳</b><span>CREATIVE SOLUTIONS</span>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading reveal"><div><span class="eyebrow">WHAT WE DO</span><h2>Everything you need,<br><em>under one roof.</em></h2></div><p>Choose a service and tell us what you need. We’ll help bring your idea to life.</p></div>
+      <div class="service-grid">
+        <article class="service-card reveal"><div class="service-icon">▤</div><span class="card-kicker">01 / PRINT</span><h3>Document Printing</h3><p>Everyday documents, notes, assignments and professional print requirements.</p><a href="#order" data-service="Document Printing">Order this service ↗</a></article>
+        <article class="service-card featured reveal"><div class="service-icon">▧</div><span class="card-kicker">02 / CREATIVE</span><h3>Graphic Design</h3><p>Creative artwork for posters, invitations, banners, flyers and more.</p><a href="#order" data-service="Graphic Design">Order this service ↗</a></article>
+        <article class="service-card reveal"><div class="service-icon">▣</div><span class="card-kicker">03 / LARGE FORMAT</span><h3>Banner & Flex</h3><p>Make your message stand out with impactful display and promotional prints.</p><a href="#order" data-service="Banner & Flex">Order this service ↗</a></article>
+        <article class="service-card reveal"><div class="service-icon">✳</div><span class="card-kicker">04 / DIGITAL</span><h3>Digital Services</h3><p>Helpful digital and document support for personal and business needs.</p><a href="#order" data-service="Digital Services">Order this service ↗</a></article>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="gallery">
+      <div class="section-heading reveal"><div><span class="eyebrow">A LITTLE INSPIRATION</span><h2>Work that speaks<br><em>for itself.</em></h2></div><p>A glimpse of creative directions and print possibilities. Replace these demo samples with the shop’s real work.</p></div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-large reveal"><div class="sample sample-poster"><small>DESIGN / 01</small><strong>MAKE<br>YOUR<br><i>MARK.</i></strong><span>IDEAS THAT STAND OUT</span></div><label>Poster & promotional design</label></div>
+        <div class="gallery-item reveal"><div class="sample sample-invite"><small>YOU'RE INVITED</small><strong>A day<br>to remember</strong><span>CELEBRATE THE MOMENT</span></div><label>Invitation design</label></div>
+        <div class="gallery-item reveal"><div class="sample sample-brand"><span>KA ✳</span><strong>CREATIVE<br>IDENTITY</strong><small>BRAND DESIGN CONCEPT</small></div><label>Branding & creative artwork</label></div>
+      </div>
+    </section>
+
+    <section class="calculator-section section" id="calculator">
+      <div class="calculator-copy reveal"><span class="eyebrow">QUICK ESTIMATE</span><h2>Know your print<br><em>cost upfront.</em></h2><p>Choose your print preferences to get an instant demo estimate. Final pricing can be confirmed by the shop team.</p><div class="estimate-note">ⓘ Demo rates are editable in script.js. Confirm actual shop rates before publishing.</div></div>
+      <div class="calculator-card reveal">
+        <div class="field-row"><label>Print service<select id="calcService"><option value="document">Document printing</option><option value="poster">Poster / colour print</option><option value="banner">Banner / flex (per sq.ft.)</option></select></label><label>Paper size<select id="calcSize"><option value="A4">A4</option><option value="A3">A3</option><option value="A5">A5</option></select></label></div>
+        <div class="field-row"><label>Print colour<select id="calcColour"><option value="bw">Black & white</option><option value="colour">Colour</option></select></label><label>Sides<select id="calcSides"><option value="single">Single side</option><option value="double">Double side</option></select></label></div>
+        <label>Number of copies <div class="quantity-control"><button type="button" id="qtyMinus">−</button><input id="calcQty" type="number" min="1" max="10000" value="10"><button type="button" id="qtyPlus">+</button></div></label>
+        <div class="estimate-total"><span>Estimated total</span><strong id="estimateValue">₹ 20.00</strong></div>
+        <button class="btn btn-primary btn-full" id="useEstimate">Use this estimate in my order ↗</button>
+      </div>
+    </section>
+
+    <section class="order-section section" id="order">
+      <div class="section-heading reveal"><div><span class="eyebrow">LET’S GET PRINTING</span><h2>Place your order<br><em>in a few steps.</em></h2></div><p>Upload your artwork, select print preferences and submit. The shop team can review and confirm your order.</p></div>
+      <div class="order-layout">
+        <form class="order-form reveal" id="orderForm">
+          <div class="form-top"><span>NEW PRINT REQUEST</span><span class="step-pill">STEP 01 — DETAILS</span></div>
+          <div class="field-row"><label>Full name *<input name="name" required placeholder="Your name"></label><label>Mobile number *<input name="phone" required inputmode="tel" pattern="[0-9+ -]{8,15}" placeholder="10-digit mobile number"></label></div>
+          <div class="field-row"><label>Service type *<select name="service" id="orderService" required><option value="">Select a service</option><option>Document Printing</option><option>Poster / Photo Printing</option><option>Banner & Flex</option><option>Graphic Design</option><option>Digital Services</option><option>Other</option></select></label><label>Paper size<select name="size"><option>A4</option><option>A3</option><option>A5</option><option>Custom size</option><option>Not applicable</option></select></label></div>
+          <div class="field-row"><label>Print colour<select name="colour"><option>Black & White</option><option>Colour</option><option>Not applicable</option></select></label><label>Print sides<select name="sides"><option>Single side</option><option>Double side</option><option>Not applicable</option></select></label></div>
+          <div class="field-row"><label>Quantity / copies *<input name="quantity" type="number" min="1" value="1" required></label><label>How will you receive it?<select name="fulfilment"><option>Shop pickup</option><option>Delivery (confirm with shop)</option></select></label></div>
+          <label>Upload artwork / document <input id="orderFile" name="artwork" type="file" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx" /><small class="input-help">Demo supports PDF, JPG, PNG, DOC and DOCX. Max 8 MB per file.</small></label>
+          <label>Additional instructions<textarea name="notes" rows="3" placeholder="Mention paper quality, finishing, deadline or other requirements..."></textarea></label>
+          <div class="form-bottom"><div class="form-estimate"><small>DEMO ESTIMATED AMOUNT</small><strong id="orderEstimate">₹ 0.00</strong></div><button class="btn btn-primary" type="submit">Submit print order ↗</button></div>
+          <p class="form-disclaimer">By submitting, you agree that the shop team may contact you to confirm details, availability and final pricing.</p>
+        </form>
+        <aside class="order-aside reveal"><div class="aside-icon">✳</div><h3>Prefer WhatsApp?</h3><p>Already used to sending files through WhatsApp? You can continue doing that. The shop can also enter your request into the same order dashboard.</p><a class="btn btn-whatsapp" id="whatsappEnquiry" href="#" target="_blank" rel="noopener">Continue on WhatsApp ↗</a><div class="aside-divider"></div><h4>What happens next?</h4><ul><li><b>01</b> Your request is received</li><li><b>02</b> Team reviews the file and details</li><li><b>03</b> Price and payment are confirmed</li><li><b>04</b> Printing begins after approval</li></ul></aside>
+      </div>
+    </section>
+
+    <section class="track-section section" id="track">
+      <div class="track-box reveal"><div><span class="eyebrow">ORDER UPDATES</span><h2>Track your<br><em>print order.</em></h2><p>Enter the order ID shared by the shop to check the latest status.</p></div><form id="trackForm" class="track-form"><label>Order ID<input id="trackId" placeholder="e.g. KA-2026-0001" required></label><button class="btn btn-primary btn-full">Check order status ↗</button><div id="trackResult" class="track-result" aria-live="polite"></div></form></div>
+    </section>
+
+    <section class="tips-section section">
+      <div class="section-heading reveal"><div><span class="eyebrow">BEFORE YOU SEND</span><h2>A few tips for a<br><em>perfect print.</em></h2></div><p>A little preparation helps the shop team deliver a better result.</p></div>
+      <div class="tips-grid"><article class="tip-card reveal"><span>01</span><h3>Use clear files</h3><p>Upload the original, high-quality PDF or image whenever possible.</p></article><article class="tip-card reveal"><span>02</span><h3>Check dimensions</h3><p>Confirm the paper size and artwork dimensions before submitting.</p></article><article class="tip-card reveal"><span>03</span><h3>Share instructions</h3><p>Mention colour, sides, quantity, finishing and required date.</p></article></div>
+    </section>
+
+    <section class="contact-section section" id="contact"><div class="contact-card reveal"><div><span class="eyebrow">LET’S MAKE SOMETHING</span><h2>Have a project<br><em>in mind?</em></h2><p>Talk to the Kavithalayaa Arts team about your next print or design requirement.</p></div><div class="contact-actions"><a class="btn btn-primary" id="contactWhatsapp" href="#" target="_blank" rel="noopener">Chat on WhatsApp ↗</a><a class="text-link" href="#order">Or place an order online →</a></div></div></section>
+  </main>
+
+  <footer class="footer"><a class="brand brand-footer" href="#home"><span class="brand-mark">KA</span><span><strong>Kavithalayaa</strong><small>ARTS & PRINT STUDIO</small></span></a><p>Print. Create. Deliver.</p><span>© <span id="year"></span> Kavithalayaa Arts. Demo website.</span></footer>
+
+  <button class="admin-launch" id="adminLaunch" title="Open demo employee dashboard">⚙ <span>Staff</span></button>
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
+    <section class="admin-modal" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+      <div class="admin-header"><div><span class="eyebrow">KAVITHALAYAA ARTS</span><h2 id="adminTitle">Employee dashboard</h2></div><button class="icon-button" data-close-admin aria-label="Close dashboard">✕</button></div>
+      <div class="admin-login" id="adminLogin"><p>Demo staff access. Enter the demo PIN to open order management.</p><form id="loginForm"><input id="adminPin" type="password" inputmode="numeric" placeholder="Demo PIN" required><button class="btn btn-primary">Open dashboard</button></form><small>Demo PIN: <b>1234</b> (change before sharing publicly)</small></div>
+      <div class="admin-content hidden" id="adminContent">
+        <div class="admin-stats"><div><small>TOTAL ORDERS</small><strong id="statTotal">0</strong></div><div><small>NEW / PENDING</small><strong id="statPending">0</strong></div><div><small>PRINTING</small><strong id="statPrinting">0</strong></div><div><small>COMPLETED</small><strong id="statCompleted">0</strong></div></div>
+        <div class="admin-toolbar"><div><h3>Order queue</h3><p>Website orders and manually added WhatsApp orders.</p></div><div class="toolbar-actions"><button class="btn btn-outline btn-small" id="addManualOrder">+ WhatsApp order</button><button class="btn btn-outline btn-small" id="exportCsv">Export CSV</button></div></div>
+        <div class="filter-row"><input id="adminSearch" placeholder="Search order ID, customer or phone"><select id="statusFilter"><option value="all">All statuses</option><option>New</option><option>Payment Pending</option><option>Confirmed</option><option>Printing</option><option>Ready for Pickup</option><option>Completed</option><option>Cancelled</option></select></div>
+        <div id="ordersList" class="orders-list"></div>
+        <div class="admin-footnote">Demo data is saved only in this browser. A live multi-device shop system needs a secure backend, database and file storage.</div>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
